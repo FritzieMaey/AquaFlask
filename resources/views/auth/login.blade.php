@@ -1,0 +1,2 @@
+@extends('layouts.app')
+@section('content')<main class="auth-wrap"><section class="auth-card"><p class="eyebrow">WELCOME TO AQUAFLASK</p><h1>Welcome back</h1><form class="form" method="post" action="{{ route('login') }}">@csrf<label>Email address<input type="email" name="email" required></label><label>Password<input type="password" name="password" required></label><button class="button full">Login</button></form><p class="switch">New here? <a href="{{ route('register') }}">Sign up</a></p></section></main>@endsection
